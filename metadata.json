@@ -1,0 +1,6 @@
+{
+  "name": "Zen Snake AI",
+  "description": "A satisfying, AI-powered Snake game featuring intelligent pathfinding and a polished 9:16 mobile UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
